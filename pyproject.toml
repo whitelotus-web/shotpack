@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shotpack"
+version = "0.1.0"
+description = "Structured AI-film scripts: validate, export Veo/Flow prompt packs and shot lists, assemble shot clips into a finished video with ffmpeg."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["ai-film", "veo", "flow", "ffmpeg", "screenplay", "prompt", "video"]
+
+[project.scripts]
+shotpack = "shotpack.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
