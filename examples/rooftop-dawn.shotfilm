@@ -1,0 +1,36 @@
+# Rooftop Dawn — a 3-shot vertical short film.
+title: Rooftop Dawn
+aspect: 9:16
+fps: 24
+style: cinematic realism, soft golden-hour light, shallow depth of field
+
+@character MINH
+description: Vietnamese man in his early 30s, short black hair, calm expression
+wardrobe: plain white t-shirt and dark jeans
+
+@character LAN
+description: Vietnamese woman in her late 20s, long dark hair in a ponytail
+wardrobe: light blue overshirt over a white top
+
+@location ROOFTOP
+description: small city rooftop with potted plants, string lights and a low railing, skyline behind
+
+scene 1 ROOFTOP dawn
+mood: quiet, hopeful
+
+[shot 1 duration=4 camera=wide angle=eye-level movement=slow push-in]
+characters: MINH
+action: Minh steps onto the rooftop carrying two cups of coffee, stops at the railing and looks at the sunrise.
+audio: distant city hum, birds, soft wind
+
+[shot 2 duration=5 camera=medium angle=over-the-shoulder movement=static]
+characters: MINH, LAN
+action: Lan joins Minh at the railing; he hands her a cup and they smile at each other.
+dialogue: LAN: You actually woke up before the sun today.
+dialogue: MINH: Only because you promised coffee tastes better up here.
+audio: gentle morning ambience, cups clinking
+
+[shot 3 duration=4 camera=close-up angle=low movement=slow tilt-up]
+characters: MINH, LAN
+action: Their hands rest side by side on the railing as sunlight spills over the skyline; both look out in comfortable silence.
+audio: wind, faint traffic far below

@@ -1,0 +1,7 @@
+1
+00:00:04,000 --> 00:00:06,500
+Lan: You actually woke up before the sun today.
+
+2
+00:00:06,500 --> 00:00:09,000
+Minh: Only because you promised coffee tastes better up here.
